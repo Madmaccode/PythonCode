@@ -1,0 +1,30 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Local inputs and sensitive address data
+Quiz.csv
+address-input*.csv
+private-data/
+logs/private/
+
+# Local browser drivers and generated artifacts
+chromedriver
+chromedriver.exe
+geckodriver
+geckodriver.exe
+*.log
